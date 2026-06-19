@@ -1,0 +1,5 @@
+{
+  "dialect": "sqlite",
+  "out": "./migrations",
+  "schema": "./src/db/schema.ts"
+}

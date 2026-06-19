@@ -1,0 +1,8 @@
+name = "productos-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-18"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "productos-db"
+database_id = "df9b8353-cdda-4892-bb5a-d8f5261d52d4"
